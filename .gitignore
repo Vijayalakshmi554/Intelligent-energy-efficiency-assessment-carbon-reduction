@@ -1,0 +1,12 @@
+venv*/
+.venv/
+__pycache__/
+*.pyc
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.pytest_cache/
+.coverage
+
+# Local account database (contains account and session records)
+data/energy_portal.db
